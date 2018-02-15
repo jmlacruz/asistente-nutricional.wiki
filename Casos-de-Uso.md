@@ -7,9 +7,30 @@
 
 * Creador de Platillos by: @jmlacruz  
 Permite al usuario crear platillos de acuerdo a una lista de alimentos  
-![Atributo](https://drive.google.com/file/d/1L5t-LhpQfbCSknp2svIZlMz1lSeI5wuV/view?usp=sharing)
+![atributo](https://ibb.co/cE1D37)
 
 * Recordatorio a la Hora de Comer by: @jmlacruz  
 El asistente avisa al usuario cuando se acerca la hora de comer   
-![Atributo](https://drive.google.com/open?id=1stMNrTuSPUWwGM3nj8JrqEkBXLctgxhE)
+![atributo](https://ibb.co/dfFHVn)
+
+* Tips Alimenticios 
+Recomendaciones alimenticias que se le van a mostrar al usuario diariamente   
+![atributo](https://ibb.co/cvV6O7)
+
+* Lista de alimentos
+Lista de alimentos que va a utilizar el programa para consultas   
+![atributo](https://ibb.co/hLCWqn)
+
+* Calculadora de calorías
+Permite al usuario consultar las calorías a partir de una lista de alimentos   
+![atributo](https://ibb.co/mLBfi7)
+
+* Sincronizar con Google Calendar
+Que la plataforma permita la sincronización con Google Calendar  
+![atributo](https://ibb.co/koMPAn)
+
+* Interacción con Instagram
+Publicar fotos de los platillos atraves de la red social Instagram  
+![atributo](Publicar fotos de los platillos por instagram)
+
 
