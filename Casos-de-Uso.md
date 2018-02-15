@@ -31,6 +31,6 @@ Que la plataforma permita la sincronización con Google Calendar
 
 * Interacción con Instagram
 Publicar fotos de los platillos atraves de la red social Instagram  
-![atributo](Publicar fotos de los platillos por instagram)
+![atributo](https://ibb.co/kxrfi7)
 
 
