@@ -2,30 +2,30 @@
 
 * Creador de Platillos by: @jmlacruz  
 Permite al usuario crear platillos de acuerdo a una lista de alimentos  
-![atributo](https://ibb.co/cE1D37)
+[[images/crear_platillos.png]]  
 
 * Recordatorio a la Hora de Comer by: @jmlacruz  
 El asistente avisa al usuario cuando se acerca la hora de comer   
-![atributo](https://ibb.co/dfFHVn)
+[[images/recordatorio(1).png]]
 
-* Tips Alimenticios 
+* Tips Alimenticios  
 Recomendaciones alimenticias que se le van a mostrar al usuario diariamente   
-![atributo](https://ibb.co/cvV6O7)
+[[images/tips_alimenticios.png]]
 
-* Lista de alimentos
+* Lista de alimentos  
 Lista de alimentos que va a utilizar el programa para consultas   
-![atributo](https://ibb.co/hLCWqn)
+[[images/appcochinito.jpg]]
 
-* Calculadora de calorías
+* Calculadora de calorías  
 Permite al usuario consultar las calorías a partir de una lista de alimentos   
-![atributo](https://ibb.co/mLBfi7)
+[[images/calculadora_cal.png]]
 
-* Sincronizar con Google Calendar
+* Sincronizar con Google Calendar  
 Que la plataforma permita la sincronización con Google Calendar  
-![atributo](https://ibb.co/koMPAn)
+[[images/google_calendar.png]]
 
-* Interacción con Instagram
+* Interacción con Instagram  
 Publicar fotos de los platillos atraves de la red social Instagram  
-![atributo](https://ibb.co/kxrfi7)
+[[images/int_inst.jpeg]]
 
 
